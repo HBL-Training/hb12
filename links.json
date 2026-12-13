@@ -1,0 +1,186 @@
+{
+  "profile": {
+    "name": "HARBORLAND HB12",
+    "handle": "@harborland.hb12",
+    "bio": "Harborland Future Park Rangsit · Alien Universe",
+    "theme": "alien"
+  },
+  "links": [
+    {
+      "id": "l1",
+      "title": "รายงาน",
+      "url": "https://docs.google.com/document/d/1NpLagsDoUHupvkDrwbJ6xGhImwtAsoMf02NVJjPlcyQ/edit",
+      "category": "รายงาน & เอกสาร",
+      "emoji": "📄",
+      "pinned": false
+    },
+    {
+      "id": "l2",
+      "title": "ใบแจงเงิน",
+      "url": "http://bi.lt.co.th/HBL/Inputreceiptsdaily.aspx",
+      "category": "การเงิน & ใบแจงเงิน",
+      "emoji": "💵",
+      "pinned": true
+    },
+    {
+      "id": "l3",
+      "title": "เช็คยอดช็อต",
+      "url": "https://harborlandgroup-my.sharepoint.com/:f:/p/dttraining/Em-9c6Kn7vdJlG8UkuJdcigBi_ZIDG5QKyU4-f4y3Slbkw?e=8fiS2S",
+      "category": "รายงาน & เอกสาร",
+      "emoji": "📊",
+      "pinned": false
+    },
+    {
+      "id": "l4",
+      "title": "ตัดสาย WB",
+      "url": "https://bi.lt.co.th/MM/InventoryUpdateStockWristband.aspx",
+      "category": "ระบบงาน & ปฏิบัติการ",
+      "emoji": "🎗️",
+      "pinned": true
+    },
+    {
+      "id": "l5",
+      "title": "SAP",
+      "url": "https://fioriprd.harborlandgroup.com:44302/sap/bc/ui2/flp?sap-client=900&sap-language=EN#Shell-home",
+      "category": "ระบบงาน & ปฏิบัติการ",
+      "emoji": "🏢",
+      "pinned": true
+    },
+    {
+      "id": "l6",
+      "title": "K2",
+      "url": "https://hblk2prd.harborlandgroup.com/Runtime/Runtime/Form/HBL.Common.Form.Portal.Main/",
+      "category": "ระบบงาน & ปฏิบัติการ",
+      "emoji": "⚙️",
+      "pinned": false
+    },
+    {
+      "id": "l7",
+      "title": "ค่า Commis HPC",
+      "url": "https://bi.lt.co.th/HBL/CommissionHappyCareReimbursementForm.aspx",
+      "category": "การเงิน & ใบแจงเงิน",
+      "emoji": "💰",
+      "pinned": false
+    },
+    {
+      "id": "l8",
+      "title": "Pre Order Ticket",
+      "url": "https://auth.harborland.co.th/Account/Login?ReturnUrl=%2F",
+      "category": "ตั๋ว & Voucher",
+      "emoji": "🎟️",
+      "pinned": false
+    },
+    {
+      "id": "l9",
+      "title": "ค้นหา Redeem Code",
+      "url": "http://bi.lt.co.th/HBL/RedeemCodeFind2",
+      "category": "ตั๋ว & Voucher",
+      "emoji": "🔍",
+      "pinned": false
+    },
+    {
+      "id": "l10",
+      "title": "ตัดสิทธิ์ Voucher Redemption",
+      "url": "https://preorder.harborland.co.th/voucher-resolution/Account/Login",
+      "category": "ตั๋ว & Voucher",
+      "emoji": "🎫",
+      "pinned": false
+    },
+    {
+      "id": "l11",
+      "title": "ส่ง Redeem Code ให้ลูกค้า",
+      "url": "https://preorder.harborland.co.th/self-voucher-mail/Login",
+      "category": "ตั๋ว & Voucher",
+      "emoji": "✉️",
+      "pinned": false
+    },
+    {
+      "id": "l12",
+      "title": "เช็คสิทธิ์ Staff",
+      "url": "http://bi.lt.co.th/HBL/Employee_List.aspx",
+      "category": "พนักงาน & HR",
+      "emoji": "🪪",
+      "pinned": false
+    },
+    {
+      "id": "l13",
+      "title": "ตัดสิทธิ์ Staff รายวัน",
+      "url": "http://bi.lt.co.th/HBL/Input_Staff_Redeem.aspx",
+      "category": "พนักงาน & HR",
+      "emoji": "📋",
+      "pinned": false
+    },
+    {
+      "id": "l14",
+      "title": "Tiger Payroll",
+      "url": "http://payroll.lt.co.th/WebTime/default1.aspx",
+      "category": "พนักงาน & HR",
+      "emoji": "🐯",
+      "pinned": false
+    },
+    {
+      "id": "l15",
+      "title": "Tiger Mobile",
+      "url": "http://payroll.lt.co.th/WebTimemobile/default1m.aspx",
+      "category": "พนักงาน & HR",
+      "emoji": "📱",
+      "pinned": false
+    },
+    {
+      "id": "l16",
+      "title": "สลิปเงินทอน",
+      "url": "http://payroll.lt.co.th/WebSlip/WebLogin.aspx",
+      "category": "การเงิน & ใบแจงเงิน",
+      "emoji": "🧾",
+      "pinned": false
+    },
+    {
+      "id": "l17",
+      "title": "Harborland Shop",
+      "url": "https://harborlandshop.com/pos/th/",
+      "category": "ระบบงาน & ปฏิบัติการ",
+      "emoji": "🛒",
+      "pinned": false
+    },
+    {
+      "id": "l18",
+      "title": "Harborland Shop (PrestaShop™)",
+      "url": "https://harborlandshop.com/admin7803tcpvo/index.php?controller=AdminLogin&token=d7b40e782d6a7d47a38cae34571cf4ea&redirect=AdminDashboard",
+      "category": "ระบบงาน & ปฏิบัติการ",
+      "emoji": "🛍️",
+      "pinned": false
+    },
+    {
+      "id": "l19",
+      "title": "ใบแจงเงิน(ชั่วคราว)",
+      "url": "https://docs.google.com/spreadsheets/d/18xgq4fb6S7ftqylfJ9I8PExLTgyxw6zKbSkSLDAazjM/edit",
+      "category": "การเงิน & ใบแจงเงิน",
+      "emoji": "📑",
+      "pinned": false
+    },
+    {
+      "id": "l20",
+      "title": "สาขาฮาเบอร์แลนด์",
+      "url": "https://docs.google.com/document/d/1-OXnW5w29zlpq4AAznRHcLTUDZ2dhisAB0HCiDWwEv8/edit",
+      "category": "รายงาน & เอกสาร",
+      "emoji": "📍",
+      "pinned": false
+    },
+    {
+      "id": "l21",
+      "title": "เบิกค่าเดินทางพนักงาน",
+      "url": "https://forms.gle/4iXUUGoAXVekgkhM8",
+      "category": "การเงิน & ใบแจงเงิน",
+      "emoji": "🚕",
+      "pinned": false
+    },
+    {
+      "id": "l22",
+      "title": "สร้าง QR Code ฟรี ไม่มีหมดอายุ",
+      "url": "http://hs3lzx.com/qrcode/",
+      "category": "เครื่องมือเสริม",
+      "emoji": "📷",
+      "pinned": false
+    }
+  ]
+}
